@@ -1,0 +1,10 @@
+# Python compilation files
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+.DS_Store
